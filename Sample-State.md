@@ -11,6 +11,7 @@ entities: {
       post_ids: [1, 2, 3]
       },
     }
+
   posts: {
     1: {
        id: 1
@@ -21,6 +22,7 @@ entities: {
        post_liker_ids: [1, 3, 5, 10]
        },
     }
+
   comments: {
     1: {
        id: 1
@@ -30,14 +32,17 @@ entities: {
        },
     }
   }
+
 errors: {
   login: ["Invalid username or password"]
   newPost: ["All required fields must be completed"]
   newComment: ["Body cannot be empty"]
   }
+
 session: {
   user_id: 1
   username: "test1"
   profile_pic:  3
   }
+}
 ```
