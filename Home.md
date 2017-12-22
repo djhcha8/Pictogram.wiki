@@ -2,7 +2,7 @@ Welcome to the Pictogram wiki!
 
 # Pictogram Design Documents
 
-Pictogram Live
+Pictogram Live - Not live yet...
 
 * [MVP List](https://github.com/djhcha8/Pictogram/wiki/MVP-List)
 * [Wireframes](https://github.com/djhcha8/Pictogram/wiki/Wireframes)
