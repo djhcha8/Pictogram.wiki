@@ -15,7 +15,7 @@
 * NavBar
   * UserSearchIndexContainer
     * UserSearchIndex
-      *UserSearchIndexItem
+      * UserSearchIndexItem
 
 * Content
   * ContentIndexContainer
