@@ -16,11 +16,17 @@
   * UserSearchIndexContainer
     * UserSearchIndex
       * UserSearchIndexItem
+  * NotificationIndexContainer
+    * NotificationIndex
+      * NotificationIndexItem
 
 * Content
   * ContentIndexContainer
     * ContentIndex
       * ContentIndexItem
+  * StoriesIndexContainer
+    * StoriesIndex
+      * StoriesIndexItem
 
 # User Show Page
 * User Profile
