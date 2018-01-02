@@ -1,6 +1,6 @@
 # Database Schema
 
-users
+## users
 
 |column name|data type|details|
 |-|-|-|
@@ -15,8 +15,7 @@ users
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-
-photos
+## photos
 
 |column name|data type|details|
 |-|-|-|
@@ -27,8 +26,7 @@ photos
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-
-comments
+## comments
 
 |column name|data type|details|
 |-|-|-|
