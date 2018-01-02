@@ -5,14 +5,16 @@
 |column name|data type|details|
 |-|-|-|
 |id|integer|not null, primary key|
+|name|string|not null|
 |username|string|not null, indexed, unique|
 |email|string|not null, indexed, unique|
 |img_url|string|not null|
+|bio|string|not null|
 |password_digest|string|not null|
 |session_token|string|not null, indexed, unique|
 |follower_id|integer|
 |followed_user_id|integer|
-|created_at|datetime|not null|
+|created_at|datetime|not n ull|
 |updated_at|datetime|not null|
 
 ## photos
