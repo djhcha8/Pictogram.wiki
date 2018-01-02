@@ -14,7 +14,7 @@
 |session_token|string|not null, indexed, unique|
 |follower_id|integer|not null|
 |followed_user_id|integer|not null|
-|created_at|datetime|not n ull|
+|created_at|datetime|not null|
 |updated_at|datetime|not null|
 
 ## photos
