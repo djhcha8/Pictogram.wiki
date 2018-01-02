@@ -3,38 +3,39 @@
 users
 
 |column name|data type|details|
-|-----------|---------|-------|
-|id         | integer | not null, primary key |
-|username|
-|email|
-|img_url|
-|password_digest|
-|session_token|
-|follower_id|
-|followed_user_id|
-|created_at|
-|updated_at|
+|-|-|-|
+|id|integer|not null, primary key|
+|username|string|not null, indexed, unique|
+|email|string|not null, indexed, unique|
+|img_url|string|not null|
+|password_digest|string|not null|
+|session_token|string|not null, indexed, unique|
+|follower_id|integer|
+|followed_user_id|integer|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 
 
 photos
 
 |column name|data type|details|
-|-----------|---------|-------|
-|id|
-|body|
-|author_id|
-|liker_id|
-|created_at|
-|updated_at|
+|-|-|-|
+|id|integer|not null, primary key|
+|caption|string|not null|
+|author_id|integer|not null, indexed, foreign key|
+|liker_id|integer|foreign key|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 
 
 comments
 
 |column name|data type|details|
-|-----------|---------|-------|
-|id|
-|user_id|
-|photo_id|
-|liker_id|
-|created_at|
-|updated_at|
+|-|-|-|
+|id|integer|not null, primary key|
+|body|text|not null|
+|author_id|integer|not null, foreign key|
+|liker_id|integer|not null, foreign key|
+|photo_id|integer|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
