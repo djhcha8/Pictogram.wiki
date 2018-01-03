@@ -8,7 +8,7 @@
 |name|string|not null|
 |username|string|not null, indexed, unique|
 |email|string|not null, indexed, unique|
-|bio|string|not null|
+|bio|string||
 |password_digest|string|not null|
 |session_token|string|not null, indexed, unique|
 
