@@ -8,14 +8,9 @@
 |name|string|not null|
 |username|string|not null, indexed, unique|
 |email|string|not null, indexed, unique|
-|img_url|string|not null|
 |bio|string|not null|
 |password_digest|string|not null|
 |session_token|string|not null, indexed, unique|
-|follower_id|integer|not null|
-|followed_user_id|integer|not null|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
 
 ## photos
 
@@ -37,5 +32,14 @@
 |author_id|integer|not null, foreign key|
 |liker_id|integer|not null, foreign key|
 |photo_id|integer|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+## followers
+|column name|data type|details|
+|-|-|-|
+|id|integer|not null, primary key|
+|follower_id|integer|not null, foreign key|
+|followed_user_id|integer|not null, foreign key|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
